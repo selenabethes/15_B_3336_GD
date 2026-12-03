@@ -23,8 +23,8 @@ async function prosesSinkronisasi(npm, kelas, isSuccess) {
 }
 
 async function jalankanAplikasi() {
-    const npm = "241712884"
-    const kelas = "A"
+    const npm = "251713336"
+    const kelas = "B"
 
     try {
         await prosesSinkronisasi(npm, kelas, false)
